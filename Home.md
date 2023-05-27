@@ -3,4 +3,4 @@
 
 ###  Pros y contra pruebas de regresión
 
-## [Pros/Contras](https://github.com/joancolina819/ProyectoRegresionS6/wiki/Pros-Contras)
+## [Pros/Contras](Pros/Contras)
