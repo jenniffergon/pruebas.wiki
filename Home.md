@@ -3,4 +3,4 @@
 
 ###  Pros y contra pruebas de regresión
 
-## [Pros/Contras](Pros/Contras)
+## [Pros y contra resemble](Pros y contra resemble)
