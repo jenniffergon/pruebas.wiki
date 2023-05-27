@@ -3,9 +3,11 @@
 
 ###  Pros y contra pruebas de regresión
 
-## [Resemble](Resemble)
+### [Resemble](Resemble)
+
+***
 
 ###  Pros y contra pruebas E2E
 
-## [Cypress](Cypress)
-## [Kraken](Kraken)
+###  [Cypress](Cypress)
+###  [Kraken](Kraken)
