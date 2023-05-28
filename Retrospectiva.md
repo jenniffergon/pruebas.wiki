@@ -2,28 +2,30 @@
 
 #### Dejar de hacer:
 
-- Dejar bastante trabajo para el fin de semana. 
-- Desarrollar código en una aplicación sin tener una estrategia de pruebas continua.
+- No desarrollar código en una aplicación sin una estrategia de pruebas continua.
+- Evitar acumular mucho trabajo para el fin de semana.
 
 
 #### Empezar a hacer:
 
-- Profundizar en las herramientas de pruebas vistas durante el proyecto y otras que se usan en el mercado.
-- Adoptar una cultura de pruebas en todas los proyectos de desarrollo de software.
+- No desarrollar código en una aplicación sin una estrategia de pruebas continua.
+- Evitar acumular trabajo para el fin de semana.
+
 
 #### Hacer más de:
 
-- Profundizar más en los temas relacionados con los procesos de ejecución de pruebas. 
-- Fortalecer habilidades blandas para mejorar la comunicación con el grupo de trabajo. 
+- No desarrollar código en una aplicación sin una estrategia de pruebas continua.
+- Evitar acumular mucho trabajo para el fin de semana.
+
 
 #### Hacer menos de:
 
-- Dedicar mucho tiempo a la teoría en lugar de la práctica.
-- Código sin tener antes los test de prueba. 
+- No dedicar excesivo tiempo a la teoría en detrimento de la práctica.
+- Evitar escribir código sin tener previamente pruebas de prueba.
 
 #### Seguir haciendo:
 
-- Mantener comunicación constante con el equipo.
-- Trabajar en equipo colaborando y aportando con las tareas especificas.
-- Entregar tareas de calidad.
-- Estudiar y profundizar en los temas relacionados con desarrollo de software y pruebas automatizadas. 
+- Mantener una comunicación constante con el equipo.
+- Trabajar en equipo colaborando y contribuyendo con tareas específicas.
+- Entregar tareas de alta calidad.
+- Estudiar y profundizar en temas relacionados con el desarrollo de software y pruebas automatizadas.
