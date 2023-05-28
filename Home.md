@@ -11,3 +11,6 @@
 
 ###  [Cypress](Cypress)
 ###  [Kraken](Kraken)
+
+
+# Incidencias encontradas
