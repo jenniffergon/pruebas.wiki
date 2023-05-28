@@ -13,6 +13,12 @@
 ###  [Kraken](Kraken)
 
 ***
+###  Pros y contra pruebas exploratorias
 
+###  [MonkeyCypress](MonkeyCypress)
+###  [Ripper](Ripper)
+
+***
 
 # Incidencias encontradas
+### [Incidencias](Incidencias)
