@@ -19,6 +19,3 @@
 ###  [Ripper](Ripper)
 
 ***
-
-# Incidencias encontradas
-### [Incidencias](Incidencias)
